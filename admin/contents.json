@@ -1,4 +1,15 @@
 {
-  "cases": [],
+  "cases": [
+    {
+      "id": "sprawa-mxdsttbu-VQ5Q",
+      "title": "Jebać Tuska",
+      "sygnatura": "Huj ci w dupe",
+      "desc": "A spierdalaj",
+      "fileName": "sprawa-mxdsttbu-VQ5Q.html",
+      "filePath": "sprawy/sprawa-mxdsttbu-VQ5Q.html",
+      "fileUrl": "https://raw.githubusercontent.com/Piotrek761/Materia-dowodowa/main/sprawy/sprawa-mxdsttbu-VQ5Q.html",
+      "createdAt": "2026-12-07T21:45:09.544Z"
+    }
+  ],
   "generators": []
 }
